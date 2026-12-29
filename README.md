@@ -40,7 +40,7 @@ Released **ExploitLattice v1.0.0**, an open-source attack-path-aware secure code
 ### 🌍 Africa AI Incident Observatory
 Built an open, source-traceable evidence infrastructure for documenting AI incidents affecting African people, institutions and information environments.
 
-The current core dataset contains **19 curated incidents across 9 primary African countries**, supported by evidence-confidence grading, transparent impact scoring, provenance tracking and a public interactive explorer.
+The v0.12.0 core dataset contains **39 curated incidents across 12 primary African countries**, supported by evidence-confidence grading, transparent impact scoring, provenance tracking and a public interactive explorer.
 
 [Explore the Observatory](https://github.com/Briella009/Africa-AI-Incident-Observatory) · [Live Dashboard](https://aaio-africa.streamlit.app/)
 
@@ -130,8 +130,8 @@ The **v1.0.0 public release** introduces evidence-gated findings, attack-path ch
 
 ### 🌍 Africa AI Incident Observatory (AAIO)
 
-![Open Dataset](https://img.shields.io/badge/Open%20Dataset-17%20Curated%20Incidents-2EA44F?style=flat-square)
-![Africa](https://img.shields.io/badge/Africa-9%20Primary%20Countries-F4A261?style=flat-square)
+![Open Dataset](https://img.shields.io/badge/Open%20Dataset-39%20Curated%20Incidents-2EA44F?style=flat-square)
+![Africa](https://img.shields.io/badge/Africa-12%20Primary%20Countries-F4A261?style=flat-square)
 ![AI Governance](https://img.shields.io/badge/AI%20Governance-6C63FF?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Live%20Explorer-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Evidence](https://img.shields.io/badge/Evidence-Source%20Traceable-0A9396?style=flat-square)
@@ -142,7 +142,7 @@ AAIO addresses a visibility gap in global AI governance by converting fragmented
 
 The observatory incorporates explicit inclusion criteria, source provenance, evidence-confidence grading, transparent impact scoring, a conservative watchlist for uncertain AI causation, automated data validation and a searchable public dashboard.
 
-The current core dataset documents **19 curated incidents across 9 primary African countries**, creating an auditable foundation for research into AI harms, governance and accountability in African contexts.
+The v0.12.0 core dataset documents **39 curated incidents across 12 primary African countries**, creating an auditable foundation for research into AI harms, governance and accountability in African contexts.
 
 **Focus:** AI Governance • AI Safety • Responsible AI • Incident Intelligence • Africa • Public-Interest Technology
 
